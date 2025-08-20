@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/gulf",
+      "destination": "/"
+    },
+    {
+      "source": "/westafrica",
+      "destination": "/"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}
